@@ -1,6 +1,6 @@
 # <img src="https://image.ibb.co/mHMgrm/snoophp.png" height="32"/> SnooPHP framework
 
-1. [Installation]()
+1. [Installation](https://github.com/snoophp/framework/wiki/Installation)
 2. [HTTP routing](https://github.com/snoophp/framework/wiki/HTTP-routing)
     - [Basic routing](https://github.com/snoophp/framework/wiki/Basic-routing)
     - [The Request class](https://github.com/snoophp/framework/wiki/The-Request-class)
@@ -10,7 +10,10 @@
     - [Database setup](https://github.com/snoophp/framework/wiki/Database-setup)
     - [The Db class](https://github.com/snoophp/framework/wiki/The-Db-class)
     - [The Model class](https://github.com/snoophp/framework/wiki/The-Model-class)
+    - [Creating a Graph API](https://github.com/snoophp/framework/wiki/Creating-a-Graph-API)
 4. [The Curl class](https://github.com/snoophp/framework/wiki/The-Curl-class)
 6. [Working with views](https://github.com/snoophp/framework/wiki/Working-with-views)
+    - [Using Vue](https://github.com/snoophp/framework/wiki/Using-Vue)
+    - [Vue tricks](https://github.com/snoophp/framework/wiki/Vue-tricks)
 7. [Using webhooks](https://github.com/snoophp/framework/wiki/Using-webhooks)
 8. [Helpers](https://github.com/snoophp/framework/wiki/Helpers)
